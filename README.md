@@ -1,2 +1,2 @@
 # tryhackme-labs
-Personal notes from Tryhackme rooms and challenges
+Notes from TryHackMe rooms I finished.
